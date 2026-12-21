@@ -33,6 +33,12 @@ Highlights:
 
 \* Includes 1 Medium severity finding which was judged invalid, but respectfully, I believe it is worth raising as a Medium severity issue. Unfortunately for the contestants, the judges did not consider any H/M submissions as valid but I scored well based on my QA report.
 
+## Bug bounties
+
+| Protocol                 | Outcome                 | Date          | Bug type     | Description                              |
+|--------------------------|-------------------------|---------------|--------------|----------------------------------------- |
+| Private (a zkVM project) | High severity duplicate | December 2026 | Circuit under-constraint | Private |
+
 ## Private audits
 
 | Protocol   | Firm                 | Date        | Audit type   | Findings             | Description                              |
